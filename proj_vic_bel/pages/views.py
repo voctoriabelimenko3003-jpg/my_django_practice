@@ -6,8 +6,8 @@ class HomePageView(TemplateView):
 class AboutPageView(TemplateView):
     template_name = 'about.html'
 
-class AboutPageView(TemplateView):
+class TextPageView(TemplateView):
     template_name = 'text.html'
 
-class AboutPageView(TemplateView):
-    template_name = 'rezume.html'
+class ResumePageView(TemplateView):
+    template_name = 'resume.html'
