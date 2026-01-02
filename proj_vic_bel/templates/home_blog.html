@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h1>Мій Блог</h1>
+  {% for post in object_list %}
+    <div style="border-bottom: 1px solid #ccc; margin-bottom: 20px;">
+      <h2><a href="{% url 'post_detail' post.pk %}">{{ post.title }}</a></h2>
+      <p>{{ post.body|truncatewords:20 }}</p>
+    </div>
+  {% endfor %}
+{% endblock content %}

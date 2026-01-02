@@ -16,7 +16,7 @@ Including another URLconf
 """
 
 from django.contrib import admin
-from django.urls import path
+from django.urls import path, include
 from pages.views import HomePageView, AboutPageView, TextPageView, ResumePageView# Імпортуємо наші класи
 
 urlpatterns = [
@@ -25,4 +25,5 @@ urlpatterns = [
     path('about/', AboutPageView.as_view(), name='about'),
     path('text/', TextPageView.as_view(), name = 'text'),
     path('resume/', ResumePageView.as_view(), name = 'resume'), 
+    path('blog/', include('blog.urls')),
 ]

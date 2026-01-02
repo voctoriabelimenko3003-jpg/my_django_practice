@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+  <div class="post-entry">
+    <h2>{{ post.title }}</h2>
+    <p><strong>Автор:</strong> {{ post.author }}</p>
+    <p>{{ post.body }}</p>
+  </div>
+  <a href="{% url 'home_blog' %}">← Назад до списку</a>
+{% endblock content %}
