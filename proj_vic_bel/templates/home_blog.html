@@ -1,8 +1,13 @@
 {% extends 'base.html' %}
 {% block content %}
   <h1>Мій Блог</h1>
+  
+  <a href="{% url 'post_new' %}" style="background-color: #4CAF50; color: white; padding: 10px 15px; text-decoration: none; border-radius: 5px;">+ Створити новий допис</a>
+  
+  <hr>
+
   {% for post in object_list %}
-    <div style="border-bottom: 1px solid #ccc; margin-bottom: 20px;">
+    <div class="post-entry">
       <h2><a href="{% url 'post_detail' post.pk %}">{{ post.title }}</a></h2>
       <p>{{ post.body|truncatewords:20 }}</p>
     </div>

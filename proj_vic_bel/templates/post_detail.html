@@ -6,4 +6,6 @@
     <p>{{ post.body }}</p>
   </div>
   <a href="{% url 'home_blog' %}">← Назад до списку</a>
+  <a href="{% url 'post_edit' post.pk %}">Редагувати</a>
+  <a href="{% url 'post_delete' post.pk %}">Видалити</a>
 {% endblock content %}
